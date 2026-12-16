@@ -4,8 +4,8 @@ The purpose of this project is to build two different models for predicting defa
 
 ## Contents:
 - **Abstract (first milestone)**: https://docs.google.com/document/d/1ksGvn2_UnZ4Le7lSENgPS-EwSg260tjiFeRzsATK3bc/edit?usp=sharing
-- **Dataset**: 
-- **Models used**:
+- **Dataset**: https://github.com/todd-buch/2600-project/wiki/Dataset
+- **Models used**: https://github.com/todd-buch/2600-project/wiki/Models-Used
    - **Training & results of Logistic Regression**: 
-   - **Training & results of GBM**: 
-- **Further discussion**: 
+   - **Training & results of GBM**: https://github.com/todd-buch/2600-project/wiki/Training-and-Results-of-GBM
+- **Further discussion**: https://github.com/todd-buch/2600-project/wiki/Further-Discussion
