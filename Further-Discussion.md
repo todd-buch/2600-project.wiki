@@ -13,6 +13,6 @@ This is a bit better than just assigning default or not, but it still has issues
 Gender, age and marital status cannot legally be used in real US lending decisions, but we saw a correlation & decided to use it even though it's highly unethical. It is fine for a class project, and we would drop it for real use.
 
 ## How to improve
-If I had more time, I would try a lot more hyper parameters for the GBM. 
+If I had more time, I would try a lot more hyper parameters for the GBM. We would also remove gender, since we can't really do that in the workforce, and I think having more bins would help. Probably no more than 5, because while the bins help, I don't think 3 is enough, and having 4-5 I think will show more defined groups based on risk, and we could use that to assign the interest rates. We would use the GBM over the logistic regression model because while it takes more effort to get the hyper parameters right, it has better results. 
 
 
